@@ -120,18 +120,12 @@
       <h2>🌀 Giroscopio</h2>
       <p id="gyro">-</p>
     </div>
-    <div class="card">
-      <h2>🚶 Pasos</h2>
-      <p id="steps">-</p>
-    </div>
+  
     <div class="card">
       <h2>💓 Pulso</h2>
       <p id="pulse">-</p>
     </div>
-    <div class="card">
-      <h2>📊 Gráfico de Pasos</h2>
-      <canvas id="stepsChart"></canvas>
-    </div>
+    
     <div class="card">
       <h2>❤️ Gráfico de Pulso</h2>
       <canvas id="pulseChart"></canvas>
@@ -150,24 +144,7 @@
     const stepsCtx = document.getElementById('stepsChart').getContext('2d');
     const pulseCtx = document.getElementById('pulseChart').getContext('2d');
 
-    const stepsChart = new Chart(stepsCtx, {
-      type: 'line',
-      data: {
-        labels: [],
-        datasets: [{
-          label: 'Pasos',
-          data: [],
-          borderColor: '#0077cc',
-          backgroundColor: 'rgba(0, 119, 204, 0.1)',
-          fill: true,
-          tension: 0.3
-        }]
-      },
-      options: {
-        responsive: true,
-        scales: { y: { beginAtZero: true } }
-      }
-    });
+
 
     const pulseChart = new Chart(pulseCtx, {
       type: 'line',
